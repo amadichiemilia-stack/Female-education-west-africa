@@ -1,8 +1,6 @@
-# Female-education-west-africa
-Female education and fertility: Nigeria, Senegal and Niger, 2000-2023 
-
+# Female education and fertility: Nigeria, Niger and Senegal, 2000–2023
 ## Research question
-I am studying female education and fertility. i want to see how female education is associated with fertility in Nigeria, Senegal and Niger from 2000 to 2023. It matters because when women are educated, they can have the power to decide for themselves. Many girls, do not go to school because some of them get pregnant, and some of them are sent to go for child labour.
+I am studying female education and fertility. I want to see how female education is associated with fertility in Nigeria, Senegal and Niger from 2000 to 2023. It matters because when women are educated, they can have the power to decide for themselves. Many girls do not go to school because some of them get pregnant, and some of them are sent to go for child labour.
 
 ## Data
 - **Source:** World Bank, World Development Indicators (API), downloaded on 8 December 2026
