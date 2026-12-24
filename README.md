@@ -29,6 +29,7 @@ The results describe association only. They do not show that one indicator cause
 ## Files
 | File | What it is |
 |---|---|
+| `paper.pdf` | Final article (PDF) |
 | `Analysis.ipynb` | Jupyter notebook with all the code |
 | `project_data.csv` | Joined data table (country, year, fertility rate, girls' secondary enrolment) |
 | `table1_summary.csv` | Summary table for 2000, 2010 and 2023 |
